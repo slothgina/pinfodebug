@@ -1,0 +1,14 @@
+C:\Users\ginag\pinfodebug\bin\Debug\net10.0\pinfodebug.exe
+C:\Users\ginag\pinfodebug\bin\Debug\net10.0\pinfodebug.deps.json
+C:\Users\ginag\pinfodebug\bin\Debug\net10.0\pinfodebug.runtimeconfig.json
+C:\Users\ginag\pinfodebug\bin\Debug\net10.0\pinfodebug.dll
+C:\Users\ginag\pinfodebug\bin\Debug\net10.0\pinfodebug.pdb
+C:\Users\ginag\pinfodebug\obj\Debug\net10.0\pinfodebug.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ginag\pinfodebug\obj\Debug\net10.0\pinfodebug.AssemblyInfoInputs.cache
+C:\Users\ginag\pinfodebug\obj\Debug\net10.0\pinfodebug.AssemblyInfo.cs
+C:\Users\ginag\pinfodebug\obj\Debug\net10.0\pinfodebug.csproj.CoreCompileInputs.cache
+C:\Users\ginag\pinfodebug\obj\Debug\net10.0\pinfodebug.dll
+C:\Users\ginag\pinfodebug\obj\Debug\net10.0\refint\pinfodebug.dll
+C:\Users\ginag\pinfodebug\obj\Debug\net10.0\pinfodebug.pdb
+C:\Users\ginag\pinfodebug\obj\Debug\net10.0\pinfodebug.genruntimeconfig.cache
+C:\Users\ginag\pinfodebug\obj\Debug\net10.0\ref\pinfodebug.dll
